@@ -1,0 +1,20 @@
+[
+    {
+        "Descripcion": "Documentación Contractual",
+        "Orden": "001",
+        "Footer": "Por país",
+        "Idgrupo": "G01"
+    },
+    {
+        "Descripcion": "Instructivos",
+        "Orden": "002",
+        "Footer": "Por pais - FAQ",
+        "Idgrupo": "G02"
+    },
+    {
+        "Descripcion": "Políticas de Calidad",
+        "Orden": "003",
+        "Footer": "Calidad",
+        "Idgrupo": "G03"
+    }
+]

@@ -1,0 +1,52 @@
+[
+    {
+        "Id": "88405afb-afb2-50c8-8188-127a43dff033",
+        "Repository": "Repository1",
+        "Folder": "Folder1"
+    },
+    {
+        "Id": "756ce7c8-75b9-5e52-be15-a552307a97f7",
+        "Repository": "Repository2",
+        "Folder": "Folder2"
+    },
+    {
+        "Id": "81b9c439-57fa-5e56-bf32-c265e394a607",
+        "Repository": "Repository3",
+        "Folder": "Folder3"
+    },
+    {
+        "Id": "9b74d4c1-5eb3-54e7-bc46-eaa49aff7a5f",
+        "Repository": "Repository4",
+        "Folder": "Folder4"
+    },
+    {
+        "Id": "b118a308-92aa-5478-b9b9-dd9f1d8eff94",
+        "Repository": "Repository5",
+        "Folder": "Folder5"
+    },
+    {
+        "Id": "df3130b3-c66e-516f-b8ed-fcd408c52e50",
+        "Repository": "Repository6",
+        "Folder": "Folder6"
+    },
+    {
+        "Id": "0f74ff96-37e1-5d25-8242-02bb61036b3c",
+        "Repository": "Repository7",
+        "Folder": "Folder7"
+    },
+    {
+        "Id": "2f565d8c-43af-5fa0-bb07-031b4b16d2b7",
+        "Repository": "Repository8",
+        "Folder": "Folder8"
+    },
+    {
+        "Id": "9f915003-2704-5bde-9818-9a17c3d72d54",
+        "Repository": "Repository9",
+        "Folder": "Folder9"
+    },
+    {
+        "Id": "5b9a08b8-7ee2-5ae4-88cd-d0390713d4b0",
+        "Repository": "Repository10",
+        "Folder": "Folder10"
+    }
+]

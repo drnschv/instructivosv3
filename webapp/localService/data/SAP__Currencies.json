@@ -1,0 +1,62 @@
+[
+    {
+        "CurrencyCode": "fivZQ",
+        "ISOCode": "IS1",
+        "Text": "Text1",
+        "DecimalPlaces": 50
+    },
+    {
+        "CurrencyCode": "CuwfA",
+        "ISOCode": "IS2",
+        "Text": "Text2",
+        "DecimalPlaces": 182
+    },
+    {
+        "CurrencyCode": "4vkAS",
+        "ISOCode": "IS3",
+        "Text": "Text3",
+        "DecimalPlaces": 1
+    },
+    {
+        "CurrencyCode": "mADdC",
+        "ISOCode": "IS4",
+        "Text": "Text4",
+        "DecimalPlaces": 135
+    },
+    {
+        "CurrencyCode": "Ue7Fj",
+        "ISOCode": "IS5",
+        "Text": "Text5",
+        "DecimalPlaces": 128
+    },
+    {
+        "CurrencyCode": "0bAgr",
+        "ISOCode": "IS6",
+        "Text": "Text6",
+        "DecimalPlaces": 134
+    },
+    {
+        "CurrencyCode": "4BIF1",
+        "ISOCode": "IS7",
+        "Text": "Text7",
+        "DecimalPlaces": 248
+    },
+    {
+        "CurrencyCode": "45vWR",
+        "ISOCode": "IS8",
+        "Text": "Text8",
+        "DecimalPlaces": 8
+    },
+    {
+        "CurrencyCode": "crDor",
+        "ISOCode": "IS9",
+        "Text": "Text9",
+        "DecimalPlaces": 128
+    },
+    {
+        "CurrencyCode": "z1BUZ",
+        "ISOCode": "I10",
+        "Text": "Text10",
+        "DecimalPlaces": 16
+    }
+]

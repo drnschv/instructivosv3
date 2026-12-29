@@ -1,0 +1,72 @@
+[
+    {
+        "Idgrupo": "G01",
+        "Idsubgrupo": "S01",
+        "Descripcion": "Argentina",
+        "Orden": "001",
+        "Carpeta": "carpeta/ARGENTINA"
+    },
+    {
+        "Idgrupo": "G01",
+        "Idsubgrupo": "S02",
+        "Descripcion": "Colombia",
+        "Orden": "002",
+        "Carpeta": "Carpeta2"
+    },
+    {
+        "Idgrupo": "G01",
+        "Idsubgrupo": "S03",
+        "Descripcion": "Ecuador",
+        "Orden": "003",
+        "Carpeta": "Carpeta3"
+    },
+    {
+        "Idgrupo": "G01",
+        "Idsubgrupo": "S04",
+        "Descripcion": "Venezuela",
+        "Orden": "004",
+        "Carpeta": "Carpeta4"
+    },
+    {
+        "Idgrupo": "G01",
+        "Idsubgrupo": "S05",
+        "Descripcion": "Preguntas Frecuentes",
+        "Orden": "005",
+        "Carpeta": "Carpeta5"
+    },
+    {
+        "Idgrupo": "G02",
+        "Idsubgrupo": "S01",
+        "Descripcion": "Argentina",
+        "Orden": "001",
+        "Carpeta": "Carpeta6"
+    },
+    {
+        "Idgrupo": "G02",
+        "Idsubgrupo": "S02",
+        "Descripcion": "Colombia",
+        "Orden": "002",
+        "Carpeta": "Carpeta7"
+    },
+    {
+        "Idgrupo": "G02",
+        "Idsubgrupo": "S03",
+        "Descripcion": "Ecuador",
+        "Orden": "003",
+        "Carpeta": "Carpeta8"
+    },
+    {
+        "Idgrupo": "G02",
+        "Idsubgrupo": "S04",
+        "Descripcion": "Venezuela",
+        "Orden": "004",
+        "Carpeta": "Carpeta8"
+    },
+    {
+        "Idgrupo": "G03",
+        "Idsubgrupo": "S06",
+        "Descripcion": "Políticas de Calidad",
+        "Orden": "001",
+        "Carpeta": "Carpeta9"
+    }
+]

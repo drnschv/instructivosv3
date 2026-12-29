@@ -1,0 +1,98 @@
+<mvc:View controllerName="tecp.instructivosv3.controller.Subgrupos"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    displayBlock="true">
+
+    <Page title="{Descripcion}" showNavButton="true" navButtonPress=".onNavBack">
+        <content>
+
+            <TabContainer 
+                id="tabContainer"
+                items="{to_Subgrupos}"
+                class="noCloseButtons">
+
+                <items>
+                    <TabContainerItem 
+                        name="{Descripcion} (5)"
+                        key="{Idgrupo}-{Idsubgrupo}" >
+                        <content>
+                            
+                            <Table 
+                                id="id-Tabla-Archivos"
+                                items="{
+                                    path: 'to_Archivos',
+                                    templateShareable: true,
+                                    sorter: {
+                                        path: 'Archivo',
+                                        descending: false,
+                                        group: '.getGroup'
+                                    },
+                                    groupHeaderFactory: '.getGroupHeader'
+                                }"
+                                noDataText="No hay archivos disponibles">
+                                <headerToolbar>
+                                    <OverflowToolbar>
+                                        <Title id="id-Table-Title" text="{Descripcion}"/>
+                                        <ToolbarSpacer/>
+                                        <Button 
+                                            text="{i18n>subirArchivo}"
+                                            type="Emphasized" 
+                                            press=".onAddOrder"/>
+                                    </OverflowToolbar>
+                                </headerToolbar>
+                                <columns>
+                                    <!-- Columna 1: Ícono -->
+                                    <Column width="4rem" hAlign="Center">
+                                        
+                                    </Column>
+
+                                    <!-- Columna 2: Nombre y Descripción -->
+                                    <Column minScreenWidth="Tablet" demandPopin="true">
+                                        
+                                    </Column>
+
+                                    <!-- Columna 4: Acción -->
+                                    <Column width="8rem" hAlign="End">
+                                        
+                                    </Column>
+                                </columns>
+
+                                <items>
+                                    <ColumnListItem vAlign="Middle">
+                                        <cells>
+                                            <!-- 1. Ícono según el tipo de archivo (usa un formatter en el controller) -->
+                                            <Avatar src="{ parts: [ {path:'Archivo'} ], formatter: '.formatter.formatFileIcon' }" displaySize="S" />
+                                            
+                                            <!-- 2. ObjectIdentifier -->
+                                            <HBox>
+                                                <ObjectIdentifier 
+                                                    title="{Nombre} ({Archivo})" 
+                                                    text="{Descripcion}" />
+
+                                                <ObjectStatus class="sapUiMediumMarginBegin" 
+                                                    inverted="true"
+                                                    text="{= ${Borrado} === 'X' ? ${i18n>noVisible} : ${i18n>visible} }" 
+                                                    state="{= ${Borrado} === 'X' ? 'Error' : 'Success' }" /> 
+                                            </HBox>
+
+                                            <!-- 4. Botón Modificar -->
+                                            <Button 
+                                                text="{i18n>editar}" 
+                                                type="Default"
+                                                press=".onModificarArchivo" />
+                                        </cells>
+                                    </ColumnListItem>
+                                </items>
+                            </Table>
+
+                        </content>
+                    </TabContainerItem >
+                </items>
+
+            </TabContainer>
+
+        </content>
+
+    </Page>
+</mvc:View>

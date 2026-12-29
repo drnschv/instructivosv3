@@ -1,0 +1,91 @@
+<core:FragmentDefinition
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    xmlns:form="sap.ui.layout.form">
+
+    <Dialog
+        id="editArchivoDialog"
+        title="{i18n>editArchivoTitle}"
+        draggable="false"
+        resizable="false"
+        stretch="{device>/isPhone}"
+        contentWidth="40%"
+        contentHeight="auto"
+        verticalScrolling="true"
+        horizontalScrolling="false"
+        busy="{editModel>/busy}">
+
+        <content>
+            <form:SimpleForm
+                id="editArchivoForm"
+                editable="true"
+                layout="ResponsiveGridLayout"
+                labelSpanXL="4"
+                labelSpanL="4"
+                labelSpanM="12"
+                labelSpanS="12"
+                adjustLabelSpan="false"
+                emptySpanXL="0"
+                emptySpanL="0"
+                emptySpanM="0"
+                emptySpanS="0"
+                columnsXL="1"
+                columnsL="1"
+                columnsM="1"
+                singleContainerFullSize="false">
+
+                <!-- ===== Campos clave: SOLO LECTURA ===== -->
+                <Label text="{i18n>idGrupo}" required="true" visible="false"/>
+                <Input value="{Idgrupo}" editable="false" enabled="false" visible="false"/>
+
+                <Label text="{i18n>idSubgrupo}" required="true" visible="false"/>
+                <Input value="{Idsubgrupo}" editable="false" enabled="false" visible="false"/>
+
+                <Label text="{i18n>archivo}" required="true"/>
+                <Input value="{Archivo}" editable="false" enabled="false"/>
+
+                <!-- ===== Campos editables ===== -->
+                <Label text="{i18n>nombre}" required="true"/>
+                <Input id="id-input-nombre"
+                    value="{Nombre}"
+                    maxLength="70"
+                    placeholder="{i18n>nombrePlaceholder}"/>
+
+                <Label text="{i18n>descripcion}"/>
+                <TextArea id="id-textarea-descripcion"
+                    value="{Descripcion}"
+                    rows="3"
+                    maxLength="200"
+                    placeholder="{i18n>descripcionPlaceholder}"/>
+
+                <!-- Borrado logico -->
+                <Label text="{i18n>visibilidadProveedor}"/>
+                <ObjectStatus id="id-satatus-visibilidad"
+                    text="{= ${Borrado} === '' ? ${i18n>visible} : ${i18n>noVisible} }"
+                    state="{= ${Borrado} === '' ? 'Success' : 'Error' }"
+                    inverted="true"
+                    active="true"
+                    press=".onBorradoChange" />
+
+            </form:SimpleForm>
+        </content>
+
+        <beginButton>
+            <Button
+                id="btnSaveArchivo"
+                text="{i18n>save}"
+                type="Emphasized"
+                press=".onSaveArchivo"/>
+        </beginButton>
+
+        <endButton>
+            <Button
+                id="btnCancelArchivo"
+                text="{i18n>cancel}"
+                type="Reject"
+                press=".onCancelArchivo"/>
+        </endButton>
+
+    </Dialog>
+
+</core:FragmentDefinition>

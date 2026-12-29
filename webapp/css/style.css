@@ -1,0 +1,45 @@
+/* Enter your custom styles here */
+.tilesContainer {
+    padding: 1rem;
+    gap: 1rem;
+}
+
+.tile {
+    width: 12rem;
+    height: 12rem;
+    margin: 0.5rem;
+    cursor: pointer;
+    border-radius: 20px;
+    background-color: white;
+}
+
+.tileInner {
+    width: 100%;
+    height: 100%;
+    padding: 1rem;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.tileTitle {
+    font-weight: bold;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.tileIcon {
+    color: #0a6ed1;
+}
+
+.tileText {
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.noCloseButtons .sapMTSItemCloseBtnCnt {
+    visibility: hidden; /* Or display: none; to remove the extra spacing */
+}

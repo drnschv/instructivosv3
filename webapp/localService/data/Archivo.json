@@ -1,0 +1,162 @@
+[
+    {
+        "Archivo": "Archivo1.pdf",
+        "Nombre": "Nombre1",
+        "Descripcion": "Descripcion1",
+        "Borrado": "",
+        "Idgrupo": "G01",
+        "Idsubgrupo": "S01"
+    },
+    {
+        "Archivo": "s2Ku3zxswIN1IM56ad5a6Pp6bsxf.mov",
+        "Nombre": "Nombre2",
+        "Descripcion": "Descripcion2",
+        "Borrado": "",
+        "Idgrupo": "G01",
+        "Idsubgrupo": "S02"
+    },
+    {
+        "Archivo": "529EeiawVAhiyiFaybLSuaaPQY7.docx",
+        "Nombre": "Nombre3",
+        "Descripcion": "Descripcion3",
+        "Borrado": "3",
+        "Idgrupo": "G01",
+        "Idsubgrupo": "S03"
+    },
+    {
+        "Archivo": "eT8XwNsijBfYFIXrHJRrTtp.xlsx",
+        "Nombre": "Nombre4",
+        "Descripcion": "Descripcion4",
+        "Borrado": "",
+        "Idgrupo": "G01",
+        "Idsubgrupo": "S04"
+    },
+    {
+        "Archivo": "sRQE0YDf58qFQnnHX7uLfSFVT.mpeg",
+        "Nombre": "Nombre5",
+        "Descripcion": "Descripcion5",
+        "Borrado": "",
+        "Idgrupo": "G01",
+        "Idsubgrupo": "S05"
+    },
+    {
+        "Archivo": "8OAbaDaLeDva2dQQnZpvHA4q7c7.jpg",
+        "Nombre": "Nombre6",
+        "Descripcion": "Descripcion6",
+        "Borrado": "",
+        "Idgrupo": "G02",
+        "Idsubgrupo": "S01"
+    },
+    {
+        "Archivo": "1TryfVb7mE8YMxjpuAN69.pdf",
+        "Nombre": "Nombre7",
+        "Descripcion": "Descripcion7",
+        "Borrado": "",
+        "Idgrupo": "G02",
+        "Idsubgrupo": "S02"
+    },
+    {
+        "Archivo": "StGci5fbRuD2JXtQaVJJqNa.mp4",
+        "Nombre": "Nombre8",
+        "Descripcion": "Descripcion8",
+        "Borrado": "",
+        "Idgrupo": "G02",
+        "Idsubgrupo": "S02"
+    },
+    {
+        "Archivo": "YwI3qmjSfzf8j8RbiwKaPgxXy.mp3",
+        "Nombre": "Nombre9",
+        "Descripcion": "Descripcion9",
+        "Borrado": "",
+        "Idgrupo": "G03",
+        "Idsubgrupo": "S06"
+    },
+    {
+        "Archivo": "rzRnqRd6f7Xhj3htxGr3SV0bxj.doc",
+        "Nombre": "Nombre10",
+        "Descripcion": "Descripcion10",
+        "Borrado": "",
+        "Idgrupo": "G03",
+        "Idsubgrupo": "S06"
+    },
+    {
+        "Archivo": "HP8THXUs5HxhZDkJrfZ.xls",
+        "Nombre": "Nombre11 xlsx",
+        "Descripcion": "Descripcion11 xlsx",
+        "Borrado": "1",
+        "Idgrupo": "G03",
+        "Idsubgrupo": "S06"
+    },
+    {
+        "Archivo": "aoYd36z3LT12iHcW25O.txt",
+        "Nombre": "Nombre12 txt",
+        "Descripcion": "Descripcion12 TXT",
+        "Borrado": "",
+        "Idgrupo": "G02",
+        "Idsubgrupo": "S03"
+    },
+    {
+        "Archivo": "FJtElFB7tWU81iIQpL4eUOH.ppt",
+        "Nombre": "Nombre13 ppt",
+        "Descripcion": "Descripcion13 G01 S03",
+        "Borrado": "",
+        "Idgrupo": "G01",
+        "Idsubgrupo": "S03"
+    },
+    {
+        "Archivo": "Archivo_de_Video.mp4",
+        "Nombre": "Nombre14 mp4",
+        "Descripcion": "Descripcion14 mp4",
+        "Borrado": "X",
+        "Idgrupo": "G02",
+        "Idsubgrupo": "S01"
+    },
+    {
+        "Archivo": "Archivo33.pdf",
+        "Nombre": "Nombre33 pdf",
+        "Descripcion": "Descripcion33 pdf",
+        "Borrado": "X",
+        "Idgrupo": "G01",
+        "Idsubgrupo": "S01"
+    },
+    {
+        "Archivo": "Archivo33.docx",
+        "Nombre": "Nombre33 docx",
+        "Descripcion": "Descripcion33 DOCX",
+        "Borrado": "X",
+        "Idgrupo": "G01",
+        "Idsubgrupo": "S01"
+    },
+    {
+        "Archivo": "Archivo33.xlsx",
+        "Nombre": "Nombre33 xlsx",
+        "Descripcion": "Descripcion33 xlsx",
+        "Borrado": "X",
+        "Idgrupo": "G01",
+        "Idsubgrupo": "S01"
+    },
+    {
+        "Archivo": "Archivo33.ppt",
+        "Nombre": "Nombre33 ppt",
+        "Descripcion": "Descripcion33 PPT",
+        "Borrado": "X",
+        "Idgrupo": "G01",
+        "Idsubgrupo": "S01"
+    },
+    {
+        "Archivo": "Archivo33.txt",
+        "Nombre": "Nombre33 txt",
+        "Descripcion": "Descripcion33 txt",
+        "Borrado": "X",
+        "Idgrupo": "G01",
+        "Idsubgrupo": "S01"
+    },
+    {
+        "Archivo": "ZArchivoVideo.mp4",
+        "Nombre": "Video mp4",
+        "Descripcion": "Es un video mp4",
+        "Borrado": "",
+        "Idgrupo": "G01",
+        "Idsubgrupo": "S01"
+    }
+]
